@@ -1,0 +1,23 @@
+{
+ "policy": "outputs/week13/my_policy_w13.onnx",
+ "check": {
+  "input_name": true,
+  "input_shape": true,
+  "output_name": true,
+  "batch_ok": true,
+  "finite": true,
+  "range": true,
+  "size_kb": 988.0,
+  "latency_p99_ms": 0.476,
+  "latency_ok": true,
+  "torch_parity": true,
+  "PASS": true
+ },
+ "levels": {
+  "L1": 89.5,
+  "L2": 10.6,
+  "L3": 25.5,
+  "L4": 73.4,
+  "L5": 25.3
+ }
+}

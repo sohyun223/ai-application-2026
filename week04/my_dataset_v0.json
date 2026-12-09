@@ -1,0 +1,62 @@
+{
+ "name": "my_dataset_v0",
+ "author": "학번_이름",
+ "created": "2026-12-02",
+ "tinytrack": "0.3.1",
+ "expert": "ExpertPolicy(kd=2.0,kpsi=1.5)",
+ "parts": [
+  {
+   "track": "A",
+   "noise_inject": 0.0,
+   "frames": 500
+  },
+  {
+   "track": "A",
+   "noise_inject": 0.3,
+   "frames": 500
+  },
+  {
+   "track": "A",
+   "noise_inject": 0.6,
+   "frames": 500
+  },
+  {
+   "track": "B",
+   "noise_inject": 0.0,
+   "frames": 500
+  },
+  {
+   "track": "B",
+   "noise_inject": 0.3,
+   "frames": 500
+  },
+  {
+   "track": "B",
+   "noise_inject": 0.6,
+   "frames": 500
+  },
+  {
+   "track": "C",
+   "noise_inject": 0.0,
+   "frames": 500
+  },
+  {
+   "track": "C",
+   "noise_inject": 0.3,
+   "frames": 500
+  },
+  {
+   "track": "C",
+   "noise_inject": 0.6,
+   "frames": 500
+  }
+ ],
+ "summary": {
+  "n": 4500,
+  "runs": 10,
+  "straight_frac": 0.30622222222222223,
+  "abs_d_max": 0.499332457780838,
+  "abs_d_mean": 0.05897707864642143,
+  "edge_frac": 0.013333333333333334
+ }
+}
