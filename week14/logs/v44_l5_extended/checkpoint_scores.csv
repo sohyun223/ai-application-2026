@@ -1,0 +1,17 @@
+steps,onnx,pt,L5,completion,offtrack_rate,mean_abs_d
+4096,outputs/week14/v44_l5_extended/checkpoint_4096.onnx,outputs/week14/v44_l5_extended/checkpoint_4096.pt,54.322488887071316,0.9357851393114441,0.7,0.1128311337920378
+8192,outputs/week14/v44_l5_extended/checkpoint_8192.onnx,outputs/week14/v44_l5_extended/checkpoint_8192.pt,50.0319001122868,0.935910906126407,0.8,0.11321863581727934
+12288,outputs/week14/v44_l5_extended/checkpoint_12288.onnx,outputs/week14/v44_l5_extended/checkpoint_12288.pt,54.28523634555535,0.9354935436867577,0.7,0.11315924563528554
+16384,outputs/week14/v44_l5_extended/checkpoint_16384.onnx,outputs/week14/v44_l5_extended/checkpoint_16384.pt,54.30110527994698,0.9357340476090135,0.7,0.11312309730434728
+20480,outputs/week14/v44_l5_extended/checkpoint_20480.onnx,outputs/week14/v44_l5_extended/checkpoint_20480.pt,54.34341587792091,0.9358729795658852,0.7,0.1126014998482524
+24576,outputs/week14/v44_l5_extended/checkpoint_24576.onnx,outputs/week14/v44_l5_extended/checkpoint_24576.pt,54.3387196131562,0.9361284229855087,0.7,0.1129236118718106
+28672,outputs/week14/v44_l5_extended/checkpoint_28672.onnx,outputs/week14/v44_l5_extended/checkpoint_28672.pt,44.77389628316897,0.9104758060087415,0.9,0.10792525919335105
+32768,outputs/week14/v44_l5_extended/checkpoint_32768.onnx,outputs/week14/v44_l5_extended/checkpoint_32768.pt,54.39844484472626,0.9355318499368431,0.7,0.11134552418951155
+36864,outputs/week14/v44_l5_extended/checkpoint_36864.onnx,outputs/week14/v44_l5_extended/checkpoint_36864.pt,49.8402009517816,0.9289371884952193,0.8,0.1092683855879435
+40960,outputs/week14/v44_l5_extended/checkpoint_40960.onnx,outputs/week14/v44_l5_extended/checkpoint_40960.pt,40.62055367614926,0.9095222848866061,1.0,0.10661428424027178
+45056,outputs/week14/v44_l5_extended/checkpoint_45056.onnx,outputs/week14/v44_l5_extended/checkpoint_45056.pt,49.47706398566752,0.9200936535548865,0.8,0.10864548882323538
+49152,outputs/week14/v44_l5_extended/checkpoint_49152.onnx,outputs/week14/v44_l5_extended/checkpoint_49152.pt,49.84016214493044,0.9289252110079427,0.8,0.10934622861173934
+53248,outputs/week14/v44_l5_extended/checkpoint_53248.onnx,outputs/week14/v44_l5_extended/checkpoint_53248.pt,49.27904525779162,0.9166612702215555,0.8,0.10856414181977617
+57344,outputs/week14/v44_l5_extended/checkpoint_57344.onnx,outputs/week14/v44_l5_extended/checkpoint_57344.pt,44.78292432620008,0.9097920094959727,0.9,0.10707246771009135
+61440,outputs/week14/v44_l5_extended/checkpoint_61440.onnx,outputs/week14/v44_l5_extended/checkpoint_61440.pt,50.417029802068,0.9425819070164654,0.8,0.11363070478286452
+65536,outputs/week14/v44_l5_extended/checkpoint_65536.onnx,outputs/week14/v44_l5_extended/checkpoint_65536.pt,56.7654962078898,0.9930800345097962,0.7,0.11851052724529398

@@ -1,0 +1,3 @@
+version,date,change,base_version,data,train,L1,L2,L3,L4,L5,latency_ms,seeds,episodes,onnx,note,mean
+v36_fixed,12/07,상태 추정 CNN과 조향 제어기 결합,v35_geometry,30000 train / 5000 val,Geometry CNN + Controller,91.3,49.8,90.5,35.0,24.4,0.227,0,1,outputs/week14/v36_fixed.onnx,"kd=3.0, kpsi=1.5, boost=0.0",66.65
+v36_adaptive,12/07,상태 추정 CNN과 조향 제어기 결합,v35_geometry,30000 train / 5000 val,Geometry CNN + Controller,91.5,66.5,90.6,42.1,24.4,0.222,0,1,outputs/week14/v36_adaptive.onnx,"kd=3.0, kpsi=1.5, boost=0.5",72.68

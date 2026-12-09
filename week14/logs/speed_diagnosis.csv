@@ -1,0 +1,13 @@
+model,condition,score,completion,offtrack_rate,mean_abs_d
+v_start,A_normal,51.41,0.961,0.75,0.144
+v_start,B_speed,47.41,0.86,0.75,0.118
+v_start,C_style,12.65,0.274,1.0,0.076
+v_start,D_combined,13.51,0.292,1.0,0.075
+v4_speed,A_normal,85.4,1.0,0.0,0.146
+v4_speed,B_speed,47.58,0.86,0.75,0.115
+v4_speed,C_style,26.43,0.595,1.0,0.112
+v4_speed,D_combined,10.62,0.231,1.0,0.08
+reference,A_normal,85.09,1.0,0.0,0.149
+reference,B_speed,57.09,0.86,0.5,0.115
+reference,C_style,23.27,0.55,1.0,0.153
+reference,D_combined,20.31,0.459,1.0,0.116

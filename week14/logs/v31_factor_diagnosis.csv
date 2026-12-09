@@ -1,0 +1,17 @@
+version,condition,speed,every,style,score,completion,offtrack_rate,mean_abs_d
+v21_ppo_bc01,C1,1.3,50,normal,88.645,1.0,0.0,0.1135
+v21_ppo_bc01,C2,1.3,50,random,22.8516,0.5239,1.0,0.1628
+v21_ppo_bc01,C3,1.3,40,normal,85.9879,1.0,0.0,0.1401
+v21_ppo_bc01,C4,1.3,40,random,18.678,0.3369,0.8333,0.1759
+v21_ppo_bc01,C5,1.5,50,normal,58.6687,0.9645,0.6667,0.0995
+v21_ppo_bc01,C6,1.5,50,random,23.1781,0.5251,1.0,0.1526
+v21_ppo_bc01,C7,1.5,40,normal,47.9429,0.9064,0.8333,0.1053
+v21_ppo_bc01,C8,1.5,40,random,19.2416,0.3399,0.8333,0.1617
+v30_balanced_ppo,C1,1.3,50,normal,88.1492,1.0,0.0,0.1185
+v30_balanced_ppo,C2,1.3,50,random,22.2188,0.5041,1.0,0.1565
+v30_balanced_ppo,C3,1.3,40,normal,78.6132,1.0,0.1667,0.1423
+v30_balanced_ppo,C4,1.3,40,random,14.0968,0.3343,1.0,0.1759
+v30_balanced_ppo,C5,1.5,50,normal,65.3505,0.9647,0.5,0.1022
+v30_balanced_ppo,C6,1.5,50,random,23.2969,0.5238,1.0,0.1454
+v30_balanced_ppo,C7,1.5,40,normal,53.7645,0.9064,0.6667,0.11
+v30_balanced_ppo,C8,1.5,40,random,13.9025,0.3188,1.0,0.1536

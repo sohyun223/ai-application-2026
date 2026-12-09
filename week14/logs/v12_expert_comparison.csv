@@ -1,0 +1,3 @@
+version,date,change,base_version,data,train,L1,L2,L3,L4,L5,latency_ms,seeds,episodes,onnx,note,mean
+v12_full_kd20,12/02,풀 레시피 기반 BC 및 전문가 Gain 비교,-,7200 frames,"Scratch BC 12ep, lr=3e-4",89.1,81.3,88.0,39.6,27.8,0.355,0,1,outputs/week14/v12_full_kd20.onnx,"seed=1412, expert=v12_full_kd20, device=cuda, shift=False",74.5
+v12_full_kd25,12/02,풀 레시피 기반 BC 및 전문가 Gain 비교,-,7200 frames,"Scratch BC 12ep, lr=3e-4",90.3,64.8,89.2,34.9,26.1,0.353,0,1,outputs/week14/v12_full_kd25.onnx,"seed=1412, expert=v12_full_kd25, device=cuda, shift=False",69.8

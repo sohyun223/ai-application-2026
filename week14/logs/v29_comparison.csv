@@ -1,0 +1,3 @@
+version,date,change,base_version,data,train,L1,L2,L3,L4,L5,latency_ms,seeds,episodes,onnx,note,mean
+v29_fixed_bc,12/07,기존 PPO 보존 및 전문가 복구 학습,v21_ppo_bc01,12000 frames,"BC 2ep, lr=1e-5, batch=128",89.2,81.6,88.2,79.4,28.9,0.361,0,1,outputs/week14/v29_fixed_bc.onnx,Teacher anchor + v29_fixed_bc,84.6
+v29_adaptive_bc,12/07,기존 PPO 보존 및 전문가 복구 학습,v21_ppo_bc01,12000 frames,"BC 2ep, lr=1e-5, batch=128",89.7,82.1,88.5,60.6,26.4,0.352,0,1,outputs/week14/v29_adaptive_bc.onnx,Teacher anchor + v29_adaptive_bc,80.23

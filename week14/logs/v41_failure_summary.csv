@@ -1,0 +1,4 @@
+model,episodes,failures,unavoidable,disturb_failures,completion,avoidable,unavoidable_pct
+v21,10,10,9,1,0.33466000060065343,1,90.0
+v39,10,10,10,0,0.7753416745186092,0,100.0
+v40,10,9,9,0,0.7167264046645828,0,100.0

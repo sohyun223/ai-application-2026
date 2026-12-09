@@ -1,0 +1,16 @@
+version,level,score,completion,offtrack_rate,mean_abs_d
+v21_ppo_bc01,L1,89.2,1.0,0.0,0.108
+v21_ppo_bc01,L2,81.82,1.0,0.0,0.1818
+v21_ppo_bc01,L3,87.88,1.0,0.0,0.1212
+v21_ppo_bc01,L4,88.21,1.0,0.0,0.1179
+v21_ppo_bc01,L5,28.92,0.644,1.0,0.1019
+v25_ppo_heading,L1,89.25,1.0,0.0,0.1075
+v25_ppo_heading,L2,81.61,1.0,0.0,0.1839
+v25_ppo_heading,L3,87.94,1.0,0.0,0.1206
+v25_ppo_heading,L4,79.35,1.0,0.2,0.1183
+v25_ppo_heading,L5,28.96,0.645,1.0,0.1018
+v26_ppo_center,L1,89.49,1.0,0.0,0.1051
+v26_ppo_center,L2,64.56,0.878,0.2,0.1834
+v26_ppo_center,L3,88.05,1.0,0.0,0.1195
+v26_ppo_center,L4,61.84,1.0,0.6,0.1166
+v26_ppo_center,L5,32.15,0.717,1.0,0.1031

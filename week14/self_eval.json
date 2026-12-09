@@ -1,0 +1,23 @@
+{
+  "version": "v54_epoch10",
+  "policy": "week14/my_policy_best.onnx",
+  "check": {
+    "input_name": true,
+    "input_shape": true,
+    "output_name": true,
+    "batch_ok": true,
+    "finite": true,
+    "range_ok": true,
+    "size_kb": 2335,
+    "latency_p99_ms": 0.384,
+    "latency_ok": true,
+    "PASS": true
+  },
+  "levels": {
+    "L1": 90.69,
+    "L2": 85.96,
+    "L3": 90.68,
+    "L4": 89.86,
+    "L5": 83.14
+  }
+}

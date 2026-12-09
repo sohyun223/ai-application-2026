@@ -1,0 +1,4 @@
+epoch,pt,onnx,L1,L2,L3,L4,mean
+6,outputs/week14/v9_ep6.pt,outputs/week14/v9_ep6.onnx,87.66,33.63,5.94,5.61,33.21
+9,outputs/week14/v9_ep9.pt,outputs/week14/v9_ep9.onnx,87.83,82.02,4.52,5.55,44.98
+12,outputs/week14/v9_ep12.pt,outputs/week14/v9_ep12.onnx,87.81,33.73,4.49,5.53,32.89

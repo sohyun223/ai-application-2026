@@ -1,0 +1,9 @@
+steps,onnx,pt,L5,completion,offtrack_rate,mean_abs_d
+4096,outputs/week14/v43_l5_focus/checkpoint_4096.onnx,outputs/week14/v43_l5_focus/checkpoint_4096.pt,36.900200097100964,0.7530211419665072,0.9,0.10824517377132944
+8192,outputs/week14/v43_l5_focus/checkpoint_8192.onnx,outputs/week14/v43_l5_focus/checkpoint_8192.pt,36.81447186360539,0.7527705935487361,0.9,0.10977191320808508
+12288,outputs/week14/v43_l5_focus/checkpoint_12288.onnx,outputs/week14/v43_l5_focus/checkpoint_12288.pt,34.90978748572299,0.7138545733714883,0.9,0.10791086325062851
+16384,outputs/week14/v43_l5_focus/checkpoint_16384.onnx,outputs/week14/v43_l5_focus/checkpoint_16384.pt,40.148286505305556,0.7535319411419179,0.8,0.1118532380365117
+20480,outputs/week14/v43_l5_focus/checkpoint_20480.onnx,outputs/week14/v43_l5_focus/checkpoint_20480.pt,40.804735864968784,0.8330175949726712,0.9,0.11358229169662823
+24576,outputs/week14/v43_l5_focus/checkpoint_24576.onnx,outputs/week14/v43_l5_focus/checkpoint_24576.pt,40.72755242641737,0.8330005305591466,0.9,0.11490990303081189
+28672,outputs/week14/v43_l5_focus/checkpoint_28672.onnx,outputs/week14/v43_l5_focus/checkpoint_28672.pt,43.3122670576349,0.8139894163730774,0.8,0.11211983817616494
+32768,outputs/week14/v43_l5_focus/checkpoint_32768.onnx,outputs/week14/v43_l5_focus/checkpoint_32768.pt,57.07048845398635,0.8642784508467757,0.5,0.11822272317097002

@@ -216,3 +216,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Training artifacts
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+outputs/
+models/
+data/
+datasets/
+*.npz
+*.npy
+*.pt
+*.pth
+*.pyc
+*정답*
+*answer*
+.env
+.env.*
+!week14/my_policy_best.onnx
