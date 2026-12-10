@@ -1,35 +1,48 @@
 {
- "student": "202412315_박소현",
- "data": "v1",
- "best_val": 0.014456828019239778,
- "onnx": "outputs/week06/my_policy_v1.onnx",
- "compare": [
-  {
-   "policy": "expert",
-   "score": 89.824,
-   "completion": 1.0,
-   "offtrack_rate": 0.0,
-   "mean_abs_d": 0.102
+ "public": {
+  "per_track": {
+   "A": {
+    "completion": 1.0,
+    "offtrack_rate": 0.0,
+    "mean_abs_d": 0.16976416715277343,
+    "steps": 1500
+   },
+   "B": {
+    "completion": 1.0,
+    "offtrack_rate": 0.0,
+    "mean_abs_d": 0.1530664182729399,
+    "steps": 1500
+   },
+   "C": {
+    "completion": 1.0,
+    "offtrack_rate": 0.0,
+    "mean_abs_d": 0.16403453536295304,
+    "steps": 1500
+   }
   },
-  {
-   "policy": "base",
-   "score": 9.295,
-   "completion": 0.203,
-   "offtrack_rate": 1.0,
-   "mean_abs_d": 0.084
+  "completion": 1.0,
+  "offtrack_rate": 0.0,
+  "mean_abs_d": 0.1622883735962221,
+  "score": 83.77116264037778
+ },
+ "hidden": {
+  "per_track": {
+   "rand101": {
+    "completion": 1.0,
+    "offtrack_rate": 0.0,
+    "mean_abs_d": 0.15577288353016563,
+    "steps": 1500
+   },
+   "rand202": {
+    "completion": 1.0,
+    "offtrack_rate": 0.0,
+    "mean_abs_d": 0.16229181412072646,
+    "steps": 1500
+   }
   },
-  {
-   "policy": "finetune",
-   "score": 86.733,
-   "completion": 1.0,
-   "offtrack_rate": 0.0,
-   "mean_abs_d": 0.133
-  }
- ],
- "failure_C": {
-  "terminated": false,
-  "step": 802,
-  "mean_abs_d_last30": 0.0946013500876371,
-  "kappa_at_end": 0.25
+  "completion": 1.0,
+  "offtrack_rate": 0.0,
+  "mean_abs_d": 0.15903234882544603,
+  "score": 84.09676511745539
  }
 }
